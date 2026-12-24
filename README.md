@@ -1,6 +1,6 @@
 # Pad2Web — 手柄刷抖音（Chrome / Edge，Manifest V3）
 
-零依赖，两个文件：`manifest.json` / `content.js`。所有按键都翻译成抖音网页版自己的快捷键，所以只要抖音这个标签页保持在前台就能一直用，不会因为切标签而失效。
+零依赖，扩展运行时只需两个文件：`manifest.json` / `content.js`（仓库里另有本 README、`LICENSE` 与 `.gitignore`）。所有按键都翻译成抖音网页版自己的快捷键，所以只要抖音这个标签页保持在前台就能一直用，不会因为切标签而失效。
 
 ## 安装
 
