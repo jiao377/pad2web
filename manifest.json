@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Pad2Web - 手柄刷抖音",
+  "version": "2.2.0",
+  "description": "用 Xbox 手柄操作抖音网页版：摇杆/十字键切换视频，A 暂停，B 点赞，X 收藏，Y 全屏，LB/RB 点按跳 5 秒、长按 2 倍速快退/快进（保留原声），LT/RT 音量。Back/Menu/L3/R3 留空不绑定。普通网页上摇杆为平滑滚动。",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
