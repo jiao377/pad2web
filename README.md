@@ -4,10 +4,30 @@
 
 ## 安装
 
+### 第一步：拿到 `pad2web` 文件夹（任选一种）
+
+**A. 下载安装包（推荐）**：打开 [Releases](https://github.com/jiao377/pad2web/releases/latest)，在 Assets 里点 `pad2web-v2.2.0.zip` 下载；解压到任意目录（比如 `D:\Extensions\`），会得到一个名为 `pad2web` 的文件夹，里面直接是 `manifest.json`、`content.js`。
+
+**B. 网页下载源码**：在本仓库页面点绿色 **Code → Download ZIP**，下载后得到 `pad2web-main.zip`；解压后如果文件夹叫 `pad2web-main`，把它改名为 `pad2web` 即可（Chrome 只要求选中的目录里直接有 `manifest.json`，名字本身无所谓）。
+
+**C. git clone**：
+
+```bash
+git clone https://github.com/jiao377/pad2web.git
+```
+
+用其中任一方式之后，请确认选中的那个文件夹**里面**有 `manifest.json` 和 `content.js` 两个文件——如果还套了一层 `pad2web / pad2web / manifest.json`，要选里层那个；如果是点进文件夹只看到 `.zip` 压缩包，说明还没解压。
+
+### 第二步：加载到浏览器
+
 1. 打开 `chrome://extensions`（Edge 为 `edge://extensions`），右上角打开「开发者模式」。
-2. 点「加载已解压的扩展程序」，选择本文件夹 `pad2web`。
+2. 点「加载已解压的扩展程序」，选择上面那个 `pad2web` 文件夹（不是文件，是文件夹）。
 3. 连接 Xbox 手柄（USB 或蓝牙），打开/刷新抖音页面，**先按一下手柄任意键**——Chrome 规定页面必须在前台且收到一次手柄按键后才把 `navigator.getGamepads()` 暴露给页面，第一次按键会被吞掉当作"激活"。
 4. 更新扩展后记得刷新抖音页面（扩展重载后旧页面里的旧脚本会失效）。
+
+### 第三步：确认生效
+
+正常加载后，扩展卡片上应显示版本 `2.2.0`；进入抖音页面并按下手柄任意键，右下角会弹出胶囊 HUD，显示手柄名与 `v2.2.0`。
 
 ## 键位（Xbox 标准映射）
 
